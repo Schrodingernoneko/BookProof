@@ -1,4 +1,4 @@
-<img width="2560" height="1392" alt="bca37953ed94efb6dc7d8109c094b802" src="https://github.com/user-attachments/assets/b99c20fd-9199-47f4-a26b-5e4a47a45957" /># BookProof · 书校
+BookProof · 书校
 
 **简体中文** · [日本語](README.ja.md) · [English](README.en.md)　｜　1.0 · Windows x64
 
@@ -10,9 +10,9 @@
 
 ## 从影印本到对照本
 
-日本国立国会图书馆的 [NDLOCR-Lite](https://github.com/ndl-lab/ndlocr-lite)已经能够识别竖排日语文字，分析版面与阅读顺序，并把扫描影像转换为可编辑的文字。
+日本国立国会图书馆的 [NDLOCR-Lite](https://github.com/ndl-lab/ndlocr-lite)已经能够识别竖排日语文字，分析版面与阅读顺序，并把扫描影像转换为可编辑的文字。对于竖排繁体中文，则使用[ Tesseract OCR ](https://github.com/tesseract-ocr/tesseract)的繁体中文竖排识别模型（chi_tra_vert）。
 
-书校调用它完成基础识别，在此基础上用本地 AI 模型校订原文、翻译全书，再由书校把原书影像和译文排成对照本。
+书校调用它们完成基础识别，在此基础上用 AI 模型校订原文、翻译全书，再由书校把原书影像和译文排成对照本。
 <img width="2560" height="1392" alt="bca37953ed94efb6dc7d8109c094b802" src="https://github.com/user-attachments/assets/faf753c8-9d12-4831-880b-d8df0fbf2645" />
 
 
@@ -27,6 +27,7 @@
 2. 打开 PDF，选原文方向和页码。只做 OCR 可以直接开始。要校对或翻译，先在 [LM Studio](https://lmstudio.ai/) 加载模型、启动本地服务，再到书校连接模型，勾选「启用 AI」。
 3. 确认阅读顺序和译文，再选「全书范围」→「开始推理 / 续跑」→「导出对照全文PDF」。
 
-默认在本机处理。也可点「LM Studio」切换到 DeepSeek 或 OpenAI调用API key。云端会收到书籍文字、上下文、术语和提示词。
+
+默认在本机模型处理。也可点「LM Studio」切换到 DeepSeek 或 OpenAI调用API key。云端会收到书籍文字、上下文、术语和提示词。
 
 [使用手册](GUIDE.md) · [术语表](examples/terms.csv) · [保护词](examples/protected.csv) · [第三方说明](THIRD_PARTY.md)
