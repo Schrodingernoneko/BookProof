@@ -1,4 +1,5 @@
 # BookProof · 书校
+<img width="1329" height="917" alt="6dd90c8bc2163b9cb775af9cb4c29d3c" src="https://github.com/user-attachments/assets/63c2f2f3-bec1-4634-9e3a-460e815c2f19" />
 
 **简体中文** · [日本語](README.ja.md) · [English](README.en.md)　｜　1.0 · Windows x64
 
