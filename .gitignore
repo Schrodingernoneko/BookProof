@@ -1,0 +1,16 @@
+.venv/
+.build/
+__pycache__/
+*.pyc
+*.pdf
+*.gguf
+*.onnx
+*.json
+*.xml
+*.env
+*.exe
+*.log
+
+*.zip
+
+*.jsonl
