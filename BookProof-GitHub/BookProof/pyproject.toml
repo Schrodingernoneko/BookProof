@@ -1,9 +1,0 @@
-[project]
-name = "bookproof"
-version = "1.0"
-description = "Local OCR, proofreading and bilingual typesetting for scanned books"
-requires-python = ">=3.12,<3.13"
-dependencies = ["PyMuPDF==1.28.2","Pillow==13.0.0","opencc-python-reimplemented==0.1.7"]
-[tool.uv]
-package = false
-environments = ["sys_platform == 'win32' and platform_machine == 'AMD64'"]
