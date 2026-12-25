@@ -30,3 +30,7 @@
 默认在本机模型处理。也可点「LM Studio」切换到 DeepSeek 或 OpenAI 调用 API key。云端会收到书籍文字、上下文、术语和提示词。
 
 [使用手册](GUIDE.md) · [术语表](examples/terms.csv) · [保护词](examples/protected.csv) · [第三方说明](THIRD_PARTY.md)
+
+## 许可证
+
+书校的原创代码采用 [GNU AGPL v3.0（仅限第 3 版）](LICENSE)，原创文档采用 [CC BY 4.0](LICENSE-DOCS)。转载或改编文档时，请注明作者 [Schrodingernoneko](https://github.com/Schrodingernoneko/BookProof)、原文出处和许可协议，并说明所作修改。第三方内容按[各自的许可条款](THIRD_PARTY.md)使用。

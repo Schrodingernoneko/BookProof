@@ -32,3 +32,7 @@
 初期設定では、お使いのパソコン上でモデルが動作します。「LM Studio」をクリックすると、DeepSeek または OpenAI に切り替えて API キーを使うこともできます。**クラウドサービスを利用する場合は、書籍の本文、前後の文脈、用語、プロンプトが利用先のサービスに送信されます。**
 
 [使い方](GUIDE.md) · [用語集](examples/terms.csv) · [原文のまま残す語句](examples/protected.csv) · [サードパーティーに関する表記](THIRD_PARTY.md)
+
+## ライセンス
+
+书校の独自コードには [GNU AGPL v3.0（第 3 版のみ）](LICENSE)、独自に作成した文書には [CC BY 4.0](LICENSE-DOCS) が適用されます。文書を転載・改変する際は、著者 [Schrodingernoneko](https://github.com/Schrodingernoneko/BookProof)、出典、ライセンスを明記し、変更点があれば示してください。第三者の著作物には[それぞれの利用条件](THIRD_PARTY.md)が適用されます。

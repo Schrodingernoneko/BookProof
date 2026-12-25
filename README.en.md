@@ -32,3 +32,7 @@ The Chinese labels below match the screenshot.
 By default, the model runs on your computer. To use DeepSeek or OpenAI instead, click “LM Studio” to switch providers and enter your API key. **If you use a cloud provider, it receives the book text, surrounding context, terminology, and prompts.**
 
 [User guide](GUIDE.md) · [Glossary](examples/terms.csv) · [Protected terms](examples/protected.csv) · [Third-party notices](THIRD_PARTY.md)
+
+## License
+
+BookProof’s original code is licensed under [GNU AGPL v3.0 only](LICENSE). Original documentation is licensed under [CC BY 4.0](LICENSE-DOCS). When sharing or adapting the documentation, credit [Schrodingernoneko](https://github.com/Schrodingernoneko/BookProof), link to the source and license, and indicate any changes. [Third-party materials](THIRD_PARTY.md) retain their own terms.
